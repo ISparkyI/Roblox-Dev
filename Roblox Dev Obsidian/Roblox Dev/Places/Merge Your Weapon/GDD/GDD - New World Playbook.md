@@ -82,6 +82,13 @@
 ### Етап 9 — Ділянки й стенди
 - Стенди +10 / +100 / +500 WEAPONS на ділянках світу N: **замінити на зброю світу N** (тір + 35·(N-1)), не перефарбовувати. Ставити через `WeaponDisplay.place` з тим самим yaw і центром над плитою. Світ 2: Slingshot→Plasma Slinger, Musket→Ion Rifle, Pump Shotgun→Plasma Shotgun.
 
+### Етап 9.5 — Паки в SHOP (Starter / Epic / Super)
+- Нових Developer Products **не створюємо** (без Robux-продуктів): ті самі `productId` і ціни, але вміст — за світом гравця.
+- `ShopConfig.packsFor(world)`: тір зброї + `WorldConfig.offset(world)` (світ 2: 5/9/12 → 40/44/47), гроші × `WorldConfig.cashK(world)`, геми ті самі.
+- Starter (one time) — свій прапор на кожен світ: `ShopConfig.packStageKey(world)` → `PackStage` / `PackStage<N>`. **Додати `PackStage<N>` у `DataService.KEYS`**, інакше не збережеться.
+- `ShopService.grant` бере пак світу гравця на момент видачі; `ShopController.buildPack` будує картки зі `packsFor(World)` і перебудовує на зміну `World`.
+- Тест: World = N → відкрити SHOP (`UIOpen:Fire("Shop")`, картки будуються тільки при відкритті) → назви/тіри/гроші світу N; `WeaponGrant` з тіром світу N ставить зброю на ділянку.
+
 ### Етап 10 — Локалізація
 - `LocalizationService/MYW_Game`: зброя (звичайно + UPPER), сундуки, `ZONE k`, `WORLD N`, рядки порталу. 15 мов: es pt de fr id tr th ko ja zh-hans ru it uk pl nl.
 - `LocPatterns`: правила з номером світу/зони (вставляти після `^TRY ZONE`).
@@ -104,6 +111,7 @@
 - `SupplyConfig.template`, `WeaponIcons.getSupply` (`inWorld2`) — зараз тільки «світ ≥ 2 → W2».
 - `DevCleanup.DEV_ONLY` — додати `PrefabWorkshop<N>` / `SupplyWorkshop<N>`.
 - `SupplyShopController.addShop` — додати `World<N>.Spawn.Shop`.
+- `ShopConfig.Packs` напряму (замість `packsFor`), `DataService.KEYS` (`PackStage<N>`).
 
 ## 4. Помилки світу 2 і як фіксили
 
@@ -125,6 +133,7 @@
 | 14 | Прев'ю івенту відхилене | Текст, портал, зброя не в той бік, забагато мобів | Правила етапу 11 |
 | 15 | На стендах світу 2 перефарбована зброя світу 1 | Не замінили моделі | Етап 9: тільки зброя світу N |
 | 16 | Забули стенди SupplyWorkshop2 і прилавок шопу | Не в чеклісті | Етап 7.5 |
+| 18 | У SHOP світу 2 лишились паки світу 1 (Crossbow / Revolver / Pump Shotgun, $25K…) | Паки не залежали від світу | Етап 9.5: `packsFor(world)` + свій Starter-прапор на світ |
 | 17 | Upload відхилено: «not inside approved directory» | Нова папка не в дозволених | Класти файли в існуючі папки сховища (`2D/Icons`, `3D Models/...`) |
 
 ## 5. Технічні нотатки
