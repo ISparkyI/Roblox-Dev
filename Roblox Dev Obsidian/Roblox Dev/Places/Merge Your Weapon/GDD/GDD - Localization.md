@@ -1,6 +1,6 @@
 ---
 tags: [gdd, localization]
-updated: 2026-11-20
+updated: 2026-11-21
 ---
 
 # GDD - Localization
@@ -64,3 +64,9 @@ Studio не перемикає мову тестового гравця. Том�
 ## Новий текст у грі
 - Фіксований текст → новий рядок у `MYW_Game`. Мітка має бути з `AutoLocalize = true`, тобто UIKit `label` без `localize = false`.
 - Текст із числами чи іменами → нове правило в `LocPatterns`, специфічніші правила вище за загальніші.
+
+## Світ 2 (2026-11-21)
+- `MYW_Game`: +115 рядків (усього 629). Додано 35 видів зброї 36–70 і 10 сундуків світу 2 (звичайне написання і ВЕЛИКИМИ), ZONE 11–20, WORLD 3, OPEN!, тексти вікна порталу (New weapons…, YOU LOSE / YOU KEEP, Cash, Weapons on your base, Upgrades, Rebirths, Crates, Gems, Index, Passes, GO!, STAY).
+- `LocPatterns`: +4 правила для порталу — TRAVEL TO WORLD N?, CLEAR ZONE N FIRST!, WORLD N COMING SOON!, WELCOME TO WORLD N!
+- Мови таблиці тепер 15: es, pt, de, fr, id, tr, th, ko, ja, zh-hans, ru, it, uk, pl, nl.
+- Не перекладаються навмисно: адмінка (тільки для персоналу) і майстерні «(dev only)».
