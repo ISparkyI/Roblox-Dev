@@ -232,8 +232,8 @@
     },
     {
       "id": "Places/My Mining Golems/Locations/Niche Stage 3/Niche Stage 3.md",
-      "x": 494.2664489746094,
-      "y": 194.1932373046875
+      "x": 494.29998779296875,
+      "y": 194.1999969482422
     },
     {
       "id": "Places/My Mining Golems/Locations/Niche Stage 4/Niche Stage 4.md",
@@ -602,13 +602,13 @@
     },
     {
       "id": "Places/My Mining Golems/3D Models/Ores/Ores.md",
-      "x": -607.1206665039062,
-      "y": 260.2701721191406
+      "x": -607.0999755859375,
+      "y": 260.29998779296875
     },
     {
       "id": "Places/My Mining Golems/3D Models/Instruments/Instruments.md",
-      "x": -564.9806518554688,
-      "y": 118.53993225097656
+      "x": -565,
+      "y": 118.5
     },
     {
       "id": "Places/My Mining Golems/3D Models/Instruments/Carrier Crate/Carrier Crate.md",
@@ -791,104 +791,154 @@
       "y": -1450
     },
     {
+      "id": "Places/My Mining Golems/3D Models/Instruments/Pickaxe/Pickaxe.md",
+      "x": -660.7999877929688,
+      "y": 75.4000015258789
+    },
+    {
+      "id": "Places/My Mining Golems/3D Models/Ores/Coal Ore/Coal Ore.md",
+      "x": -603.2999877929688,
+      "y": 359.8999938964844
+    },
+    {
+      "id": "Places/My Mining Golems/3D Models/Ores/Copper Ore/Copper Ore.md",
+      "x": -668,
+      "y": 307.29998779296875
+    },
+    {
+      "id": "Places/My Mining Golems/3D Models/Ores/Iron Ore/Iron Ore.md",
+      "x": -700,
+      "y": 259.29998779296875
+    },
+    {
+      "id": "Places/My Mining Golems/Interactive Objects/Forge/Source/forge_window_SPEC.md",
+      "x": 167.3000030517578,
+      "y": 348.29998779296875
+    },
+    {
+      "id": "Weapons W2",
+      "x": 2030.800048828125,
+      "y": 1205
+    },
+    {
       "id": "Places/Merge Your Weapon/Merge Your Weapon.md",
-      "x": 2452.147216796875,
-      "y": -15.690539360046387
+      "x": 2450,
+      "y": 0
     },
     {
       "id": "Places/Merge Your Weapon/GDD/Merge Your Weapon - GDD.md",
-      "x": 2407.89990234375,
-      "y": -481.29998779296875
+      "x": 2405.89990234375,
+      "y": -504.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Analytics.md",
-      "x": 2395.300048828125,
-      "y": -378.8999938964844
+      "x": 2390.5,
+      "y": -379
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Balance.md",
-      "x": 2361.10009765625,
-      "y": -389.3999938964844
+      "x": 2355.89990234375,
+      "y": -388.3999938964844
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Crates.md",
-      "x": 2332.5,
-      "y": -411
+      "x": 2325.300048828125,
+      "y": -407.20001220703125
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Fight.md",
-      "x": 2313,
-      "y": -441
+      "x": 2301.300048828125,
+      "y": -433.79998779296875
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - HUD and Windows.md",
-      "x": 2304.89990234375,
-      "y": -475.8999938964844
+      "x": 2285.699951171875,
+      "y": -466.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Item Shop.md",
-      "x": 2309.300048828125,
-      "y": -511.3999938964844
+      "x": 2279.89990234375,
+      "y": -501.5
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Localization.md",
-      "x": 2325.5,
-      "y": -543.4000244140625
+      "x": 2284.199951171875,
+      "y": -537.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Mobs and Drops.md",
-      "x": 2351.699951171875,
-      "y": -567.7999877929688
+      "x": 2298.5,
+      "y": -570.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Multiplayer.md",
-      "x": 2384.699951171875,
-      "y": -581.7999877929688
+      "x": 2321.39990234375,
+      "y": -597.7000122070312
+    },
+    {
+      "id": "Places/Merge Your Weapon/GDD/GDD - New World Playbook.md",
+      "x": 2351.199951171875,
+      "y": -617.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Rebirth.md",
-      "x": 2420.5,
-      "y": -583.7000122070312
+      "x": 2385.39990234375,
+      "y": -628.5
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Roadmap.md",
-      "x": 2454.699951171875,
-      "y": -573.2000122070312
+      "x": 2421.300048828125,
+      "y": -629.2000122070312
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Saves.md",
-      "x": 2483.300048828125,
-      "y": -551.5999755859375
+      "x": 2455.89990234375,
+      "y": -619.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Shop and Passes.md",
-      "x": 2502.800048828125,
-      "y": -521.5999755859375
+      "x": 2486.5,
+      "y": -601.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Spawn and Zones.md",
-      "x": 2510.89990234375,
-      "y": -486.70001220703125
+      "x": 2510.5,
+      "y": -574.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Supplies.md",
-      "x": 2506.5,
-      "y": -451.1000061035156
+      "x": 2526.10009765625,
+      "y": -542.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Tutorial.md",
-      "x": 2490.300048828125,
-      "y": -419.20001220703125
+      "x": 2531.89990234375,
+      "y": -506.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Upgrades.md",
-      "x": 2464.10009765625,
-      "y": -394.79998779296875
+      "x": 2527.5,
+      "y": -471.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/GDD/GDD - Weapons and Merge.md",
-      "x": 2431.10009765625,
-      "y": -380.79998779296875
+      "x": 2513.300048828125,
+      "y": -438.20001220703125
+    },
+    {
+      "id": "Places/Merge Your Weapon/GDD/GDD - World 2.md",
+      "x": 2490.39990234375,
+      "y": -410.6000061035156
+    },
+    {
+      "id": "Places/Merge Your Weapon/GDD/GDD - World 2 - Mobs.md",
+      "x": 2460.60009765625,
+      "y": -390.6000061035156
+    },
+    {
+      "id": "Places/Merge Your Weapon/GDD/GDD - World 2 - Status.md",
+      "x": 2426.39990234375,
+      "y": -379.79998779296875
     },
     {
       "id": "Places/Merge Your Weapon/World/World.md",
@@ -1087,578 +1137,903 @@
     },
     {
       "id": "Places/Merge Your Weapon/GDD - Admin Panel.md",
-      "x": 2253.223388671875,
-      "y": -348.990478515625
+      "x": 2309,
+      "y": 51.29999923706055
     },
     {
       "id": "Places/Merge Your Weapon/Portal Island.md",
-      "x": 2671.232177734375,
-      "y": 243.6920623779297
+      "x": 2309,
+      "y": -51.29999923706055
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Merge Your Weapon - 3D Models.md",
-      "x": 2147.89990234375,
-      "y": 360
+      "x": 2074.39990234375,
+      "y": 706.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Weapons.md",
-      "x": 2226.10009765625,
-      "y": 803.7000122070312
+      "x": 2528.10009765625,
+      "y": 917.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/AntiMaterielRifle/AntiMaterielRifle.md",
-      "x": 2233.10009765625,
-      "y": 603.2999877929688
+      "x": 2367.89990234375,
+      "y": 797.2000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/AssaultRifle/AssaultRifle.md",
-      "x": 2268.800048828125,
-      "y": 607.7999877929688
+      "x": 2392,
+      "y": 770.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/AutoShotgun/AutoShotgun.md",
-      "x": 2303.10009765625,
-      "y": 618.5999755859375
+      "x": 2420.5,
+      "y": 748.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/BattleRifle/BattleRifle.md",
-      "x": 2334.89990234375,
-      "y": 635.2999877929688
+      "x": 2452.5,
+      "y": 732.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Blowpipe/Blowpipe.md",
-      "x": 2363.300048828125,
-      "y": 657.4000244140625
+      "x": 2486.89990234375,
+      "y": 721.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Blunderbuss/Blunderbuss.md",
-      "x": 2387.199951171875,
-      "y": 684.2000122070312
+      "x": 2522.60009765625,
+      "y": 717.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Bow/Bow.md",
-      "x": 2405.89990234375,
-      "y": 714.9000244140625
+      "x": 2558.39990234375,
+      "y": 719.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Crossbow/Crossbow.md",
-      "x": 2418.89990234375,
-      "y": 748.5
+      "x": 2593.300048828125,
+      "y": 728.2999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/DoubleBarrel/DoubleBarrel.md",
-      "x": 2425.699951171875,
-      "y": 783.7999877929688
+      "x": 2626.199951171875,
+      "y": 743
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Flintlock/Flintlock.md",
-      "x": 2426,
-      "y": 819.7000122070312
+      "x": 2655.800048828125,
+      "y": 763.2999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/GatlingShotgun/GatlingShotgun.md",
-      "x": 2420,
-      "y": 855.2000122070312
+      "x": 2681.39990234375,
+      "y": 788.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/GrenadeGatling/GrenadeGatling.md",
-      "x": 2407.699951171875,
-      "y": 888.9000244140625
+      "x": 2702,
+      "y": 818.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/GrenadeLauncher/GrenadeLauncher.md",
-      "x": 2389.5,
-      "y": 920
+      "x": 2717,
+      "y": 850.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/HandCannon/HandCannon.md",
-      "x": 2366.10009765625,
-      "y": 947.2999877929688
+      "x": 2726,
+      "y": 885.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/HeavyMachineGun/HeavyMachineGun.md",
-      "x": 2338.300048828125,
-      "y": 970
+      "x": 2728.60009765625,
+      "y": 921.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/HeavyMinigun/HeavyMinigun.md",
-      "x": 2306.800048828125,
-      "y": 987.2999877929688
+      "x": 2724.699951171875,
+      "y": 957.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/HuntingRifle/HuntingRifle.md",
-      "x": 2272.699951171875,
-      "y": 998.7999877929688
+      "x": 2714.60009765625,
+      "y": 991.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/LMG/LMG.md",
-      "x": 2237.10009765625,
-      "y": 1004
+      "x": 2698.39990234375,
+      "y": 1023.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/LeverRifle/LeverRifle.md",
-      "x": 2201.199951171875,
-      "y": 1002.7000122070312
+      "x": 2676.800048828125,
+      "y": 1052.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Minigun/Minigun.md",
-      "x": 2166.10009765625,
-      "y": 995.0999755859375
+      "x": 2650.300048828125,
+      "y": 1076.800048828125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/MissileLauncher/MissileLauncher.md",
-      "x": 2132.89990234375,
-      "y": 981.2999877929688
+      "x": 2620,
+      "y": 1096.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Musket/Musket.md",
-      "x": 2102.699951171875,
-      "y": 961.7999877929688
+      "x": 2586.699951171875,
+      "y": 1109.699951171875
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/PumpShotgun/PumpShotgun.md",
-      "x": 2076.39990234375,
-      "y": 937.2000122070312
+      "x": 2551.5,
+      "y": 1117.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/QuadRocketLauncher/QuadRocketLauncher.md",
-      "x": 2055,
-      "y": 908.2999877929688
+      "x": 2515.60009765625,
+      "y": 1118
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/RecoillessRifle/RecoillessRifle.md",
-      "x": 2039.0999755859375,
-      "y": 876.0999755859375
+      "x": 2480,
+      "y": 1112.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Revolver/Revolver.md",
-      "x": 2029.199951171875,
-      "y": 841.5
+      "x": 2446,
+      "y": 1100.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/RocketLauncher/RocketLauncher.md",
-      "x": 2025.5999755859375,
-      "y": 805.7000122070312
+      "x": 2414.699951171875,
+      "y": 1083.300048828125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/SMG/SMG.md",
-      "x": 2028.5,
-      "y": 769.9000244140625
+      "x": 2387,
+      "y": 1060.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Slingshot/Slingshot.md",
-      "x": 2037.699951171875,
-      "y": 735.0999755859375
+      "x": 2363.800048828125,
+      "y": 1032.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/SniperRifle/SniperRifle.md",
-      "x": 2053,
-      "y": 702.5999755859375
+      "x": 2345.89990234375,
+      "y": 1001.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/Stick/Stick.md",
-      "x": 2073.800048828125,
-      "y": 673.2999877929688
+      "x": 2333.89990234375,
+      "y": 967.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/SwarmLauncher/SwarmLauncher.md",
-      "x": 2099.5,
-      "y": 648.2000122070312
+      "x": 2328.10009765625,
+      "y": 932.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/TitanCannon/TitanCannon.md",
-      "x": 2129.300048828125,
-      "y": 628.0999755859375
+      "x": 2328.699951171875,
+      "y": 896.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/TripleMinigun/TripleMinigun.md",
-      "x": 2162.300048828125,
-      "y": 613.5999755859375
+      "x": 2335.699951171875,
+      "y": 861.2000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Weapons/TwinMachineGun/TwinMachineGun.md",
-      "x": 2197.199951171875,
-      "y": 605.2999877929688
+      "x": 2348.89990234375,
+      "y": 827.7000122070312
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/ArcShotgun/ArcShotgun.md",
+      "x": 2089.39990234375,
+      "y": 1013.2000122070312
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/AutoPlasmaLauncher/AutoPlasmaLauncher.md",
+      "x": 2122.699951171875,
+      "y": 1026.800048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/BeamCannon/BeamCannon.md",
+      "x": 2153.10009765625,
+      "y": 1046
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/FusionLauncher/FusionLauncher.md",
+      "x": 2179.5,
+      "y": 1070.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/GaussRifle/GaussRifle.md",
+      "x": 2201.10009765625,
+      "y": 1099.0999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/GravityMortar/GravityMortar.md",
+      "x": 2217.300048828125,
+      "y": 1131.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/HeavyPlasmaGun/HeavyPlasmaGun.md",
+      "x": 2227.5,
+      "y": 1165.699951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/HeavyPulseRifle/HeavyPulseRifle.md",
+      "x": 2231.300048828125,
+      "y": 1201.5
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/HeavyRailgun/HeavyRailgun.md",
+      "x": 2228.699951171875,
+      "y": 1237.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/IonRifle/IonRifle.md",
+      "x": 2219.699951171875,
+      "y": 1272.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/LaserAutocannon/LaserAutocannon.md",
+      "x": 2204.699951171875,
+      "y": 1304.800048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/LaserMachineGun/LaserMachineGun.md",
+      "x": 2184.10009765625,
+      "y": 1334.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/LaserSMG/LaserSMG.md",
+      "x": 2158.5,
+      "y": 1359.5999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/NanoMissilePod/NanoMissilePod.md",
+      "x": 2128.89990234375,
+      "y": 1379.9000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/NeedleGun/NeedleGun.md",
+      "x": 2096.10009765625,
+      "y": 1394.5999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/NovaCannon/NovaCannon.md",
+      "x": 2061.199951171875,
+      "y": 1403.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/ParticleCannon/ParticleCannon.md",
+      "x": 2025.300048828125,
+      "y": 1405.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PhotonBow/PhotonBow.md",
+      "x": 1989.5999755859375,
+      "y": 1401.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PhotonMinigun/PhotonMinigun.md",
+      "x": 1955.199951171875,
+      "y": 1390.699951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PlasmaGrenadeLauncher/PlasmaGrenadeLauncher.md",
+      "x": 1923.300048828125,
+      "y": 1374.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PlasmaRevolver/PlasmaRevolver.md",
+      "x": 1894.800048828125,
+      "y": 1352.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PlasmaShotgun/PlasmaShotgun.md",
+      "x": 1870.5999755859375,
+      "y": 1325.699951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PlasmaSlinger/PlasmaSlinger.md",
+      "x": 1851.699951171875,
+      "y": 1295.0999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PulseCarbine/PulseCarbine.md",
+      "x": 1838.5,
+      "y": 1261.699951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/PulseRifle/PulseRifle.md",
+      "x": 1831.4000244140625,
+      "y": 1226.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/QuadLaserTurret/QuadLaserTurret.md",
+      "x": 1830.800048828125,
+      "y": 1190.5
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/RailCrossbow/RailCrossbow.md",
+      "x": 1836.5999755859375,
+      "y": 1155
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/Railgun/Railgun.md",
+      "x": 1848.5999755859375,
+      "y": 1121.0999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/RayPistol/RayPistol.md",
+      "x": 1866.5,
+      "y": 1090
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/RotaryPlasmaCannon/RotaryPlasmaCannon.md",
+      "x": 1889.699951171875,
+      "y": 1062.5
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/ScatterBlaster/ScatterBlaster.md",
+      "x": 1917.4000244140625,
+      "y": 1039.5999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/SingularityCannon/SingularityCannon.md",
+      "x": 1948.800048828125,
+      "y": 1022
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/SparkBlaster/SparkBlaster.md",
+      "x": 1982.800048828125,
+      "y": 1010.2999877929688
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/SwarmDroneLauncher/SwarmDroneLauncher.md",
+      "x": 2018.300048828125,
+      "y": 1004.7999877929688
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Weapons W2/TwinIonShotgun/TwinIonShotgun.md",
+      "x": 2054.199951171875,
+      "y": 1005.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Mobs.md",
-      "x": 1765.0999755859375,
-      "y": 581
+      "x": 1387.4000244140625,
+      "y": 766.5
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/AcidSpitter/AcidSpitter.md",
+      "x": 1774.0999755859375,
+      "y": 813.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Animations/Animations.md",
-      "x": 1966.699951171875,
-      "y": 515.5
+      "x": 1768.0999755859375,
+      "y": 849.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/AstroBrute/AstroBrute.md",
+      "x": 1758.800048828125,
+      "y": 884.2000122070312
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/AstroZombie/AstroZombie.md",
+      "x": 1746.4000244140625,
+      "y": 918
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/BioEngineer/BioEngineer.md",
+      "x": 1730.9000244140625,
+      "y": 950.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/CoreMutant/CoreMutant.md",
+      "x": 1712.4000244140625,
+      "y": 981.2999877929688
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/CrystalGolem/CrystalGolem.md",
+      "x": 1691.199951171875,
+      "y": 1010.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/CrystalMiner/CrystalMiner.md",
+      "x": 1667.4000244140625,
+      "y": 1037.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/CyberPunk/CyberPunk.md",
+      "x": 1641.199951171875,
+      "y": 1062.0999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/DiverZombie/DiverZombie.md",
+      "x": 1612.9000244140625,
+      "y": 1084.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/DroneHacker/DroneHacker.md",
+      "x": 1582.5999755859375,
+      "y": 1103.699951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/HarpoonGunner/HarpoonGunner.md",
+      "x": 1550.5999755859375,
+      "y": 1120.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/HiveDrone/HiveDrone.md",
+      "x": 1517.300048828125,
+      "y": 1133.800048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/HiveQueen/HiveQueen.md",
+      "x": 1482.9000244140625,
+      "y": 1144.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/Kraken/Kraken.md",
+      "x": 1447.5999755859375,
+      "y": 1151.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/MoonSniper/MoonSniper.md",
+      "x": 1411.800048828125,
+      "y": 1155.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/PatientZero/PatientZero.md",
+      "x": 1375.800048828125,
+      "y": 1155.9000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/R15 Pipeline.md",
+      "x": 1340,
+      "y": 1153.199951171875
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/R15 Pipeline - Zone 10.md",
+      "x": 1304.5,
+      "y": 1147.0999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/RiftWalker/RiftWalker.md",
+      "x": 1269.699951171875,
+      "y": 1137.9000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/RiftZombie/RiftZombie.md",
+      "x": 1235.9000244140625,
+      "y": 1125.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/RiotMech/RiotMech.md",
+      "x": 1203.5,
+      "y": 1109.9000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SandCrawler/SandCrawler.md",
+      "x": 1172.5999755859375,
+      "y": 1091.5
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SandWorm/SandWorm.md",
+      "x": 1143.5,
+      "y": 1070.300048828125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/ShardThrower/ShardThrower.md",
+      "x": 1116.5,
+      "y": 1046.4000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SkyGuard/SkyGuard.md",
+      "x": 1091.800048828125,
+      "y": 1020.2999877929688
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SpitterAlien/SpitterAlien.md",
+      "x": 1069.699951171875,
+      "y": 991.9000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SporeShaman/SporeShaman.md",
+      "x": 1050.199951171875,
+      "y": 961.5999755859375
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/StormArcher/StormArcher.md",
+      "x": 1033.699951171875,
+      "y": 929.7000122070312
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/StormKnight/StormKnight.md",
+      "x": 1020.0999755859375,
+      "y": 896.2999877929688
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SwampHydra/SwampHydra.md",
+      "x": 1009.7000122070312,
+      "y": 861.9000244140625
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Mobs/SwampZombie/SwampZombie.md",
+      "x": 1002.5,
+      "y": 826.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieAxeThrower/ZombieAxeThrower.md",
-      "x": 1974.9000244140625,
-      "y": 550.5
+      "x": 998.5999755859375,
+      "y": 790.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieCharred/ZombieCharred.md",
-      "x": 1977,
-      "y": 586.4000244140625
+      "x": 998,
+      "y": 754.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieChemist/ZombieChemist.md",
-      "x": 1973.0999755859375,
-      "y": 622.2000122070312
+      "x": 1000.7000122070312,
+      "y": 719
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieCommander/ZombieCommander.md",
-      "x": 1963.0999755859375,
-      "y": 656.7000122070312
+      "x": 1006.7999877929688,
+      "y": 683.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieCyborg/ZombieCyborg.md",
-      "x": 1947.5,
-      "y": 689.0999755859375
+      "x": 1016,
+      "y": 648.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieDynamiter/ZombieDynamiter.md",
-      "x": 1926.5999755859375,
-      "y": 718.4000244140625
+      "x": 1028.5,
+      "y": 615
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieExperiment/ZombieExperiment.md",
-      "x": 1901.0999755859375,
-      "y": 743.7000122070312
+      "x": 1039.2668549237703,
+      "y": 575.3010942356862
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieFarmer/ZombieFarmer.md",
-      "x": 1871.5999755859375,
-      "y": 764.2999877929688
+      "x": 1062.4000244140625,
+      "y": 551.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieFarmerBoss/ZombieFarmerBoss.md",
-      "x": 1839.0999755859375,
-      "y": 779.7000122070312
+      "x": 1083.5999755859375,
+      "y": 522.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieFirefighter/ZombieFirefighter.md",
-      "x": 1804.5,
-      "y": 789.2999877929688
+      "x": 1107.5,
+      "y": 495.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieGravedigger/ZombieGravedigger.md",
-      "x": 1768.699951171875,
-      "y": 793
+      "x": 1133.5999755859375,
+      "y": 470.79998779296875
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieHazmat/ZombieHazmat.md",
-      "x": 1732.800048828125,
-      "y": 790.5999755859375
+      "x": 1162,
+      "y": 448.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieIceBrute/ZombieIceBrute.md",
-      "x": 1697.9000244140625,
-      "y": 782.0999755859375
+      "x": 1192.300048828125,
+      "y": 429.20001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieLabAssistant/ZombieLabAssistant.md",
-      "x": 1664.9000244140625,
-      "y": 767.7999877929688
+      "x": 1224.199951171875,
+      "y": 412.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieLavaGolem/ZombieLavaGolem.md",
-      "x": 1634.800048828125,
-      "y": 748.2000122070312
+      "x": 1257.5999755859375,
+      "y": 399.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieLumberjack/ZombieLumberjack.md",
-      "x": 1608.4000244140625,
-      "y": 723.7999877929688
+      "x": 1292,
+      "y": 388.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieMachineGunner/ZombieMachineGunner.md",
-      "x": 1586.5,
-      "y": 695.2000122070312
+      "x": 1327.300048828125,
+      "y": 381.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieMiner/ZombieMiner.md",
-      "x": 1565.1192626953125,
-      "y": 659.7677612304688
+      "x": 1363.0999755859375,
+      "y": 377.6000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieMutant/ZombieMutant.md",
-      "x": 1558.699951171875,
-      "y": 629.2000122070312
+      "x": 1399,
+      "y": 377
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieNecromancer/ZombieNecromancer.md",
-      "x": 1553.5,
-      "y": 593.5999755859375
+      "x": 1434.9000244140625,
+      "y": 379.79998779296875
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombiePolarExplorer/ZombiePolarExplorer.md",
-      "x": 1554.4000244140625,
-      "y": 557.7000122070312
+      "x": 1470.4000244140625,
+      "y": 385.79998779296875
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombiePolice/ZombiePolice.md",
-      "x": 1561.4000244140625,
-      "y": 522.4000244140625
+      "x": 1505.199951171875,
+      "y": 395.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieRadioOperator/ZombieRadioOperator.md",
-      "x": 1574.199951171875,
-      "y": 488.79998779296875
+      "x": 1538.9000244140625,
+      "y": 407.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieSkeleton/ZombieSkeleton.md",
-      "x": 1592.5999755859375,
-      "y": 457.8999938964844
+      "x": 1571.4000244140625,
+      "y": 423
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieSoldier/ZombieSoldier.md",
-      "x": 1615.800048828125,
-      "y": 430.5
+      "x": 1602.300048828125,
+      "y": 441.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieTourist/ZombieTourist.md",
-      "x": 1643.4000244140625,
-      "y": 407.3999938964844
+      "x": 1631.4000244140625,
+      "y": 462.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieVolcanologist/ZombieVolcanologist.md",
-      "x": 1674.5,
-      "y": 389.3999938964844
+      "x": 1658.4000244140625,
+      "y": 486.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/ZombieWorker/ZombieWorker.md",
-      "x": 1708.199951171875,
-      "y": 376.79998779296875
+      "x": 1683,
+      "y": 512.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 10 Mobs.md",
-      "x": 1743.5,
-      "y": 370.1000061035156
+      "x": 1705.199951171875,
+      "y": 541
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 3 Mobs.md",
-      "x": 1779.5,
-      "y": 369.5
+      "x": 1724.5999755859375,
+      "y": 571.2999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 4 Mobs.md",
-      "x": 1815,
-      "y": 375
+      "x": 1741.199951171875,
+      "y": 603.2999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 5 Mobs.md",
-      "x": 1849.0999755859375,
-      "y": 386.3999938964844
+      "x": 1754.800048828125,
+      "y": 636.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 6 Mobs.md",
-      "x": 1880.800048828125,
-      "y": 403.3999938964844
+      "x": 1765.199951171875,
+      "y": 671
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 7 Mobs.md",
-      "x": 1909.199951171875,
-      "y": 425.5
+      "x": 1772.4000244140625,
+      "y": 706.2999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 8 Mobs.md",
-      "x": 1933.4000244140625,
-      "y": 452.1000061035156
+      "x": 1776.300048828125,
+      "y": 742.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Mobs/Zone 9 Mobs.md",
-      "x": 1952.800048828125,
-      "y": 482.3999938964844
+      "x": 1776.9000244140625,
+      "y": 778.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Supplies.md",
-      "x": 1948.5,
-      "y": 267.1000061035156
+      "x": 1900.4000244140625,
+      "y": 513.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Bandage/Bandage.md",
-      "x": 2004.4000244140625,
-      "y": 309.20001220703125
+      "x": 1935.4000244140625,
+      "y": 573.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/BodyArmor/BodyArmor.md",
-      "x": 1969,
-      "y": 334
+      "x": 1893.0999755859375,
+      "y": 582.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/EnergyDrink/EnergyDrink.md",
-      "x": 1925.699951171875,
-      "y": 333.29998779296875
+      "x": 1853.5999755859375,
+      "y": 565.2000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Grenade/Grenade.md",
-      "x": 1891.199951171875,
-      "y": 307.20001220703125
+      "x": 1832,
+      "y": 527.7000122070312
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/IceGrenade/IceGrenade.md",
-      "x": 1878.5,
-      "y": 265.79998779296875
+      "x": 1836.5,
+      "y": 484.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/KamikazeDrone/KamikazeDrone.md",
-      "x": 1892.5999755859375,
-      "y": 224.89999389648438
+      "x": 1865.4000244140625,
+      "y": 452.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Medkit/Medkit.md",
-      "x": 1928,
-      "y": 200.10000610351562
+      "x": 1907.800048828125,
+      "y": 443.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Mine/Mine.md",
-      "x": 1971.300048828125,
-      "y": 200.89999389648438
+      "x": 1947.300048828125,
+      "y": 461.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Molotov/Molotov.md",
-      "x": 2005.800048828125,
-      "y": 226.89999389648438
+      "x": 1968.9000244140625,
+      "y": 498.6000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Supplies/Turret/Turret.md",
-      "x": 2018.5,
-      "y": 268.29998779296875
+      "x": 1964.4000244140625,
+      "y": 541.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/Crates.md",
-      "x": 2072.60009765625,
-      "y": 153.3000030517578
+      "x": 2065.699951171875,
+      "y": 456.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/CityCrate/CityCrate.md",
-      "x": 2082.39990234375,
-      "y": 222.60000610351562
+      "x": 2053.5,
+      "y": 525.4000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/FarmCrate/FarmCrate.md",
-      "x": 2039.800048828125,
-      "y": 215.10000610351562
+      "x": 2018.199951171875,
+      "y": 507.8999938964844
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/FrostCrate/FrostCrate.md",
-      "x": 2009.699951171875,
-      "y": 184
+      "x": 1997.9000244140625,
+      "y": 474.1000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/GraveCrate/GraveCrate.md",
-      "x": 2003.699951171875,
-      "y": 141.1999969482422
+      "x": 1999.199951171875,
+      "y": 434.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/LabCrate/LabCrate.md",
-      "x": 2024,
-      "y": 103
+      "x": 2021.5999755859375,
+      "y": 402.20001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/LavaCrate/LavaCrate.md",
-      "x": 2062.89990234375,
-      "y": 84
+      "x": 2057.89990234375,
+      "y": 386.8999938964844
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/LumberCrate/LumberCrate.md",
-      "x": 2105.5,
-      "y": 91.5
+      "x": 2096.800048828125,
+      "y": 393.79998779296875
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/MilitaryCrate/MilitaryCrate.md",
-      "x": 2135.60009765625,
-      "y": 122.5999984741211
+      "x": 2125.800048828125,
+      "y": 420.6000061035156
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/MiningCrate/MiningCrate.md",
-      "x": 2141.60009765625,
-      "y": 165.5
+      "x": 2135.699951171875,
+      "y": 458.70001220703125
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Crates/ToxicCrate/ToxicCrate.md",
-      "x": 2121.300048828125,
-      "y": 203.6999969482422
+      "x": 2123.39990234375,
+      "y": 496.20001220703125
+    },
+    {
+      "id": "Places/Merge Your Weapon/3D Models/Crates/World2/World 2 Crates.md",
+      "x": 2092.699951171875,
+      "y": 521.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Farm Props.md",
-      "x": 2302.89990234375,
-      "y": 416.5
+      "x": 2229.5,
+      "y": 762.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Barrel/Barrel.md",
-      "x": 2369.199951171875,
-      "y": 337.5
+      "x": 2295.800048828125,
+      "y": 683.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Cabbage/Cabbage.md",
-      "x": 2395.10009765625,
-      "y": 370.20001220703125
+      "x": 2321.60009765625,
+      "y": 716.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Crate/Crate.md",
-      "x": 2405.89990234375,
-      "y": 410.5
+      "x": 2332.39990234375,
+      "y": 756.7999877929688
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/HayBale/HayBale.md",
-      "x": 2399.89990234375,
-      "y": 451.70001220703125
+      "x": 2326.39990234375,
+      "y": 798.0999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Pumpkin/Pumpkin.md",
-      "x": 2378,
-      "y": 487.20001220703125
+      "x": 2304.5,
+      "y": 833.5999755859375
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Tractor/Tractor.md",
-      "x": 2343.800048828125,
-      "y": 511.20001220703125
+      "x": 2270.300048828125,
+      "y": 857.5
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Farm Props/Wheat/Wheat.md",
-      "x": 2302.89990234375,
-      "y": 519.5999755859375
+      "x": 2229.5,
+      "y": 865.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Sandbags/Sandbags.md",
-      "x": 2253.0863823026516,
-      "y": 274.6344103471199
+      "x": 2238.800048828125,
+      "y": 692
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Shop/Shop.md",
-      "x": 2290.800048828125,
-      "y": 277.5
+      "x": 2217.300048828125,
+      "y": 623.9000244140625
     },
     {
       "id": "Places/Merge Your Weapon/3D Models/Watchtower/Watchtower.md",
-      "x": 2242.5,
-      "y": 224.89999389648438
+      "x": 2169.10009765625,
+      "y": 571.2000122070312
     },
     {
-      "id": "Places/My Mining Golems/3D Models/Instruments/Pickaxe/Pickaxe.md",
-      "x": -660.75341796875,
-      "y": 75.44628143310547
+      "id": "Places/Merge Your Weapon/PreviewAndVideo/Trailer/Trailer - Restore Guide.md",
+      "x": 2328.10009765625,
+      "y": -195.10000610351562
     },
     {
-      "id": "Places/My Mining Golems/3D Models/Ores/Coal Ore/Coal Ore.md",
-      "x": -603.2897338867188,
-      "y": 359.8643798828125
+      "id": "Places/Merge Your Weapon/PreviewAndVideo/Trailer/TrailerDirector.md",
+      "x": 2382.800048828125,
+      "y": -220
     },
     {
-      "id": "Places/My Mining Golems/3D Models/Ores/Copper Ore/Copper Ore.md",
-      "x": -668.0125122070312,
-      "y": 307.30694580078125
-    },
-    {
-      "id": "Places/My Mining Golems/3D Models/Ores/Iron Ore/Iron Ore.md",
-      "x": -700.020263671875,
-      "y": 259.3125305175781
-    },
-    {
-      "id": "Places/My Mining Golems/Interactive Objects/Forge/Source/forge_window_SPEC.md",
-      "x": 167.29486083984375,
-      "y": 348.3031311035156
+      "id": "Places/Merge Your Weapon/PreviewAndVideo/Trailer/TrailerService.md",
+      "x": 2442,
+      "y": -229.89999389648438
     }
   ],
   "pinnedNodes": [

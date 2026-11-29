@@ -1,0 +1,1 @@
+{"armA": "RightArm", "armB": "LeftArm", "legA": "RightLeg", "legB": "LeftLeg", "torso": ["Torso"], "head": ["Head"], "extra": {}, "waist": 3.0, "neck": 4.1, "shoulder": 3.6, "elbow": 2.95, "wrist": 1.98, "hip": 1.75, "knee": 0.95, "ankle": 0.32, "shoulderX": {"A": -1.86, "B": 1.86}, "hipX": {"A": -0.64, "B": 0.64}}
