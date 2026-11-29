@@ -24,6 +24,9 @@ updated: 2026-11-15
 - `ServerScriptService.AnalyticsFunnels` — усі воронки; створює `Remotes.Analytics`.
 - `StarterPlayerScripts.AnalyticsClient` — шле «open» при відкритті вікон `Shop` / `SupplyShop` (`UIOpen`).
 
+## Воронка «Goals» (2026-11-23)
+Одноразова. Крок 1 «Goals started», далі крок k + 1 = виконана ціль k («Goal 1: GET A TIER 3 WEAPON!» …). Логує `GoalService`. Цілі описані в `GDD - HUD and Windows`.
+
 ## Ще не зроблено
 - ребьорти 1…6 як воронка;
 - економіка: `LogEconomyEvent` (гроші й геми: джерела / витрати).
